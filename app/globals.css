@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+:root {
+  --restaurant-ink: #17201d;
+  --restaurant-paper: #f6f4ef;
+  --restaurant-panel: #fffdfa;
+  --restaurant-line: #e7e2d9;
+  --restaurant-wine: #9d2e32;
+  --restaurant-forest: #16211d;
+  --restaurant-saffron: #f3b55d;
+}
+
+* { box-sizing: border-box; }
+html { min-height: 100%; background: var(--restaurant-paper); }
+body { min-height: 100vh; margin: 0; background: var(--restaurant-paper); color: var(--restaurant-ink); font-family: var(--font-geist-sans), Arial, sans-serif; }
+button, input, select, textarea { font: inherit; }
+button, select { touch-action: manipulation; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid #e6a445; outline-offset: 2px; }
+::selection { background: #f2cf96; color: #17201d; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+
+@media print {
+  body { background: white; color: black; }
+}

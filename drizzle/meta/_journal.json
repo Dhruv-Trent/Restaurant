@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1787400261843,
+      "tag": "0000_cynical_the_captain",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1787402430371,
+      "tag": "0001_fancy_blade",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1787423371250,
+      "tag": "0002_optimal_leech",
+      "breakpoints": true
+    }
+  ]
+}

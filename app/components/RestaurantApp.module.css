@@ -1,0 +1,17 @@
+.loading { min-height: 100vh; display: grid; place-content: center; justify-items: center; gap: 9px; background: #f6f4ef; color: #18221e; }
+.loading span { width: 48px; height: 48px; display: grid; place-items: center; border-radius: 14px; background: #edb25b; font: 800 25px Georgia, serif; box-shadow: 0 12px 30px #6f4d1e24; }
+.loading strong { margin-top: 8px; font: 500 25px Georgia, serif; }
+.loading small { color: #7c7b74; }
+.connection { position: fixed; z-index: 90; left: 16px; bottom: 14px; height: 30px; display: flex; align-items: center; gap: 7px; padding: 0 11px; border: 1px solid #dedbd4; border-radius: 999px; background: #fffdf9e8; backdrop-filter: blur(12px); box-shadow: 0 6px 18px #1f241f14; color: #656a66; font-size: 10px; font-weight: 650; }
+.connection i { width: 7px; height: 7px; border-radius: 50%; background: #48876c; }
+.connection.saving i, .connection.connecting i { background: #c98e34; animation: pulse 1.2s infinite; }
+.connection.offline { color: #984842; border-color: #ead0cc; }.connection.offline i { background: #bd554d; }
+.toast { position: fixed; z-index: 100; right: 20px; bottom: 18px; max-width: min(380px, calc(100vw - 36px)); padding: 13px 16px; border-radius: 11px; background: #18241f; color: white; box-shadow: 0 18px 42px #17201d38; font-size: 12px; font-weight: 650; animation: arrive .25s ease-out; }
+.toast.success { background: #1f644a; }.toast.warning { background: #9a671e; }.toast.danger { background: #953c3f; }.toast.info { background: #263e55; }
+.recovery { position: fixed; z-index: 95; left: 16px; bottom: 54px; max-width: min(520px, calc(100vw - 32px)); display: flex; align-items: center; gap: 10px; padding: 11px 12px; border: 1px solid #e0c690; border-radius: 12px; background: #fff8e8f2; box-shadow: 0 16px 36px #382d1730; color: #5c4218; backdrop-filter: blur(12px); }
+.recovery div { display: grid; gap: 2px; margin-right: auto; }.recovery strong { font-size: 12px; }.recovery span { font-size: 10px; color: #806c48; }
+.recovery button { min-height: 34px; padding: 0 10px; border: 1px solid #d5bd8c; border-radius: 8px; background: #fffdf8; color: #684a17; font-size: 11px; font-weight: 700; cursor: pointer; }
+@keyframes pulse { 50% { opacity: .35; } }
+@keyframes arrive { from { opacity: 0; transform: translateY(8px); } }
+@media (max-width: 700px) { .connection { left: 10px; bottom: 9px; }.toast { right: 10px; bottom: 48px; }.recovery { left: 10px; bottom: 48px; flex-wrap: wrap; }.recovery div { flex-basis: 100%; } }
+@media print { .connection, .toast, .recovery { display: none; } }
